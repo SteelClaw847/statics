@@ -1,0 +1,15 @@
+body {
+    background-color: #366792;
+    font-family: Calibri, sans-serif;
+}
+
+h4 {
+    color: blue;
+    font-size: 28px;
+}
+
+ul {
+    list-style-type: square;
+    font-size: 20px;
+    color: rgb(49, 128, 95);
+}

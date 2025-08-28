@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo template 2</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <font> <h4>Información de Usuario</h4>
+        <img src="{% static 'image/superman.jpg' %}" alt="Imagen" width="300" height="300">
+        <ul type="square">
+            <li>Id : {{ ID }}</li>
+            <li>Nombre : {{ NOMBRE }}</li>
+            <li>email : {{ EMAIL }}</li>
+            <li>edad : {{ edad }}</li>
+        </ul>
+        {% if ID < 18 %}
+    <p style="color:red;">El usuario es menor de edad.</p>
+    {% else %}
+    <p style="color:rgb(0, 255, 0);">El usuario es mayor de edad.</p>
+        {% endif %}
+    </font>
+</body>
+</html>
